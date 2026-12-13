@@ -13,7 +13,7 @@
 
 ## 🔥🔥🔥 News!!
 * Dec 12, 2024: 🤗 Our work has been accepted by AAAI 2025! Congratulations!
-* Feb 21, 2025: 🚀 Code and dataset have been released! [Dataset Link](https://docs.google.com/forms/d/e/1FAIpQLSf33G5mdwXeqwabfbXnEboMpj48iCNlQBAY_up4kLuZiqCPUQ/viewform?usp=dialog)
+* Feb 21, 2025: 🚀 Code and dataset have been released! [Dataset Link](https://huggingface.co/datasets/RascalGdd/PmLR50)
 
 
 ## PmLR50 Dataset and PmNet
@@ -28,7 +28,7 @@ conda env create -f PmNet.yml
 conda activate Pmnet
 ```
 ### Prepare your data
-Download processed data from [PmLR50](https://docs.google.com/forms/d/e/1FAIpQLSf33G5mdwXeqwabfbXnEboMpj48iCNlQBAY_up4kLuZiqCPUQ/viewform?usp=dialog);
+Download processed data from [PmLR50](https://huggingface.co/datasets/RascalGdd/PmLR50);
 
 **Note:** The **PmLR50 dataset** is released under a CC BY-NC-ND 4.0 license. Commercial use, redistribution and public release of modified or derivative versions of the dataset are prohibited without prior written permission.
 
